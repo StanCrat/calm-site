@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="=8<5-8;;NAB@0F8O 452>G:8-2>;H51=8FK 2 :@0A=>9 <0=B88 8 1>;LH>9 H;O?5 (2 4CE5 53C<8=)">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1b1538"/>
+      <stop offset="55%" stop-color="#0f0b26"/>
+      <stop offset="100%" stop-color="#070512"/>
+    </radialGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffdf6b" stop-opacity="0.0"/>
+      <stop offset="35%" stop-color="#ffdf6b" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#ff6a3d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff2d55" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="cape" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b3182d"/>
+      <stop offset="55%" stop-color="#8f1024"/>
+      <stop offset="100%" stop-color="#5a0b16"/>
+    </linearGradient>
+    <linearGradient id="hatRed" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bf1a33"/>
+      <stop offset="100%" stop-color="#6a0d1c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe08a"/>
+      <stop offset="60%" stop-color="#f0b93a"/>
+      <stop offset="100%" stop-color="#b77a10"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd9c9"/>
+      <stop offset="100%" stop-color="#f1b9a6"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2b1f"/>
+      <stop offset="100%" stop-color="#1d140d"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="10" result="off"/>
+      <feColorMatrix in="off" type="matrix"
+        values="0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0.45 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="outerGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feColorMatrix in="b" type="matrix"
+        values="1 0 0 0 0
+                0 0.85 0 0 0
+                0 0 0.2 0 0
+                0 0 0 0.8 0" result="c"/>
+      <feMerge>
+        <feMergeNode in="c"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- Stars -->
+  <g opacity="0.55">
+    <circle cx="142" cy="210" r="2" fill="#ffffff"/>
+    <circle cx="224" cy="120" r="1.5" fill="#ffffff"/>
+    <circle cx="875" cy="175" r="2" fill="#ffffff"/>
+    <circle cx="740" cy="86" r="1.5" fill="#ffffff"/>
+    <circle cx="640" cy="240" r="1.3" fill="#ffffff"/>
+    <circle cx="80" cy="520" r="1.2" fill="#ffffff"/>
+    <circle cx="930" cy="520" r="1.1" fill="#ffffff"/>
+    <circle cx="860" cy="760" r="1.4" fill="#ffffff"/>
+    <circle cx="120" cy="820" r="1.7" fill="#ffffff"/>
+  </g>
+
+  <!-- Explosion magic -->
+  <g filter="url(#outerGlow)">
+    <path d="M512 152 C592 170, 690 238, 720 330 C752 428, 686 514, 584 530 C646 570, 668 650, 610 720
+             C555 786, 448 790, 394 726 C360 688, 348 640, 360 594 C308 606, 256 594, 218 556
+             C152 492, 160 382, 236 332 C290 296, 360 294, 410 318 C422 258, 458 176, 512 152 Z"
+          fill="url(#glow)" opacity="0.85"/>
+    <path d="M512 210 C584 228, 650 286, 668 356 C686 430, 634 496, 560 506
+             C604 540, 618 600, 578 650 C538 700, 462 702, 424 654
+             C398 624, 390 590, 398 560 C360 566, 322 556, 294 528
+             C244 478, 250 404, 306 368 C344 344, 396 342, 432 360
+             C444 306, 476 228, 512 210 Z"
+          fill="#ffdf6b" opacity="0.22"/>
+  </g>
+
+  <!-- Ground shadow -->
+  <ellipse cx="520" cy="860" rx="270" ry="70" fill="#000" opacity="0.35"/>
+
+  <!-- Character group -->
+  <g filter="url(#softShadow)">
+    <!-- Staff -->
+    <g transform="translate(720 520) rotate(18)">
+      <rect x="-12" y="-240" width="24" height="520" rx="12" fill="#2b1b10"/>
+      <rect x="-7" y="-220" width="14" height="480" rx="7" fill="#3a2616" opacity="0.85"/>
+      <circle cx="0" cy="-270" r="44" fill="url(#gold)"/>
+      <circle cx="0" cy="-270" r="28" fill="#2a7dff" opacity="0.95"/>
+      <path d="M0 -312 C20 -302, 32 -278, 26 -256 C18 -232, -18 -226, -34 -248 C-52 -272, -38 -304, 0 -312 Z"
+            fill="#9ad7ff" opacity="0.65"/>
+    </g>
+
+    <!-- Cape -->
+    <path d="M340 520 C300 600, 282 720, 330 820 C360 882, 430 920, 512 920
+             C604 920, 676 874, 704 812 C740 732, 720 604, 676 520
+             C632 438, 570 414, 512 414 C452 414, 390 438, 340 520 Z"
+          fill="url(#cape)"/>
+    <!-- Cape inner -->
+    <path d="M390 560 C372 650, 390 748, 440 814 C468 850, 502 866, 512 866
+             C522 866, 556 850, 584 814 C634 748, 650 650, 632 560
+             C600 500, 556 474, 512 474 C468 474, 422 500, 390 560 Z"
+          fill="#2b1a10" opacity="0.55"/>
+
+    <!-- Body -->
+    <path d="M420 560 C420 510, 462 470, 512 470 C562 470, 604 510, 604 560
+             C604 638, 574 720, 512 720 C450 720, 420 638, 420 560 Z"
+          fill="#1a1822" opacity="0.95"/>
+    <path d="M448 590 C448 560, 474 536, 512 536 C550 536, 576 560, 576 590
+             C576 640, 556 686, 512 686 C468 686, 448 640, 448 590 Z"
+          fill="#ffffff" opacity="0.08"/>
+
+    <!-- Belt -->
+    <rect x="414" y="640" width="196" height="26" rx="13" fill="url(#gold)"/>
+    <rect x="500" y="632" width="46" height="42" rx="10" fill="#6d4a10" opacity="0.65"/>
+    <circle cx="523" cy="653" r="8" fill="#ffe08a" opacity="0.9"/>
+
+    <!-- Head -->
+    <circle cx="512" cy="402" r="130" fill="url(#skin)"/>
+    <!-- Cheeks -->
+    <ellipse cx="450" cy="430" rx="26" ry="16" fill="#ff7aa2" opacity="0.22"/>
+    <ellipse cx="574" cy="430" rx="26" ry="16" fill="#ff7aa2" opacity="0.22"/>
+
+    <!-- Hair -->
+    <path d="M390 410 C386 318, 452 262, 512 262 C586 262, 654 322, 642 416
+             C636 462, 608 496, 580 516 C562 532, 546 540, 530 546
+             C532 520, 520 506, 512 502 C504 506, 492 520, 494 546
+             C478 540, 462 532, 444 516 C412 490, 394 456, 390 410 Z"
+          fill="url(#hair)"/>
+    <!-- Bangs -->
+    <path d="M404 386 C446 352, 476 346, 512 352 C548 346, 578 352, 620 386
+             C598 420, 566 438, 534 438 C526 420, 520 410, 512 406
+             C504 410, 498 420, 490 438 C458 438, 426 420, 404 386 Z"
+          fill="#22160e" opacity="0.95"/>
+
+    <!-- Eyes -->
+    <g>
+      <ellipse cx="462" cy="412" rx="34" ry="28" fill="#111"/>
+      <ellipse cx="562" cy="412" rx="34" ry="28" fill="#111"/>
+      <ellipse cx="462" cy="418" rx="22" ry="18" fill="#c1002a"/>
+      <ellipse cx="562" cy="418" rx="22" ry="18" fill="#c1002a"/>
+      <circle cx="452" cy="410" r="6" fill="#fff" opacity="0.9"/>
+      <circle cx="552" cy="410" r="6" fill="#fff" opacity="0.9"/>
+      <path d="M430 392 C444 378, 456 374, 474 378" stroke="#0b0b0b" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <path d="M550 378 C568 374, 580 378, 594 392" stroke="#0b0b0b" stroke-width="10" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- Mouth -->
+    <path d="M486 462 C504 476, 520 476, 538 462" stroke="#7a2e2e" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.85"/>
+
+    <!-- Hat -->
+    <g>
+      <!-- Brim -->
+      <path d="M250 342 C324 290, 424 270, 512 270 C600 270, 700 290, 774 342
+               C816 372, 800 410, 750 424 C676 446, 594 456, 512 456
+               C430 456, 348 446, 274 424 C224 410, 208 372, 250 342 Z"
+            fill="#1a1110" opacity="0.9"/>
+      <path d="M286 352 C352 310, 438 296, 512 296 C586 296, 672 310, 738 352
+               C764 370, 756 392, 720 402 C650 424, 582 432, 512 432
+               C442 432, 374 424, 304 402 C268 392, 260 370, 286 352 Z"
+            fill="url(#hatRed)"/>
+
+      <!-- Cone -->
+      <path d="M372 316 C408 178, 468 112, 512 112 C556 112, 616 178, 652 316
+               C610 298, 562 288, 512 288 C462 288, 414 298, 372 316 Z"
+            fill="url(#hatRed)"/>
+      <!-- Hat band -->
+      <path d="M392 296 C432 278, 472 270, 512 270 C552 270, 592 278, 632 296
+               C612 330, 566 354, 512 354 C458 354, 412 330, 392 296 Z"
+            fill="#0f0e16" opacity="0.9"/>
+      <!-- Gold trim -->
+      <path d="M392 296 C432 278, 472 270, 512 270 C552 270, 592 278, 632 296"
+            stroke="url(#gold)" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <!-- Side talisman -->
+      <g transform="translate(672 350) rotate(12)">
+        <rect x="-22" y="-20" width="44" height="86" rx="10" fill="url(#gold)"/>
+        <rect x="-12" y="-10" width="24" height="66" rx="8" fill="#8f1024" opacity="0.85"/>
+        <circle cx="0" cy="44" r="8" fill="#1a1822" opacity="0.65"/>
+      </g>
+    </g>
+
+    <!-- Collar -->
+    <path d="M410 510 C440 474, 476 456, 512 456 C548 456, 584 474, 614 510
+             C586 542, 552 560, 512 560 C472 560, 438 542, 410 510 Z"
+          fill="url(#gold)"/>
+    <path d="M438 510 C458 490, 486 480, 512 480 C538 480, 566 490, 586 510
+             C566 532, 542 544, 512 544 C482 544, 458 532, 438 510 Z"
+          fill="#2b1a10" opacity="0.55"/>
+
+    <!-- Hands -->
+    <circle cx="392" cy="620" r="36" fill="url(#skin)"/>
+    <circle cx="640" cy="620" r="36" fill="url(#skin)"/>
+
+    <!-- Sleeves -->
+    <path d="M360 590 C340 600, 330 630, 340 660 C354 700, 404 704, 428 672
+             C444 650, 442 612, 420 592 C402 576, 380 580, 360 590 Z"
+          fill="#7d0f22"/>
+    <path d="M664 590 C684 600, 694 630, 684 660 C670 700, 620 704, 596 672
+             C580 650, 582 612, 604 592 C622 576, 644 580, 664 590 Z"
+          fill="#7d0f22"/>
+  </g>
+
+  <!-- Subtle vignette -->
+  <rect width="1024" height="1024" fill="#000" opacity="0.14"/>
+</svg>

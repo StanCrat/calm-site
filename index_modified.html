@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="ru">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Техніки Спокою</title>
+  <title>Мегумин (аниме)</title>
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa&family=Roboto&display=swap" rel="stylesheet">
   <style>
     body {
@@ -43,6 +43,8 @@
       justify-content: center;
       height: 100vh;
       z-index: 1;
+      flex-direction: column;
+      gap: 14px;
     }
 
     .centered-image-container img {
@@ -53,7 +55,21 @@
       border-radius: 20px;
       box-shadow: 0 14px 28px rgba(0, 0, 0, 0.4);
       transition: all 1s ease;
-      object-fit: cover;
+      object-fit: contain;
+      background: rgba(255,255,255,0.05);
+    }
+
+    .caption {
+      text-align: center;
+      max-width: min(900px, 86vw);
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(255,255,255,0.72);
+      box-shadow: 0 10px 24px rgba(0,0,0,0.25);
+      font-size: 16px;
+      line-height: 1.35;
+      z-index: 1;
+      user-select: none;
     }
 
     .menu-icon {
@@ -134,7 +150,10 @@
   <div class="menu-icon" onclick="toggleMenu()">☰</div>
 
   <div class="centered-image-container">
-    <img id="mainImage" src="" alt="Картинка заспокоєння" />
+    <img id="mainImage" src="" alt="Мегумин в аниме-стиле (SVG)" onclick="changeBackground()" />
+    <div class="caption">
+      Мегумин (аниме-стилизация, локальный SVG). Открой меню справа, чтобы вернуть “режим спокойствия” с рандомными картинками.
+    </div>
   </div>
 
   <div class="side-menu" id="menu">
@@ -187,6 +206,7 @@
 
   <script>
     const images = [
+      { url: "./megumin_anime.svg", color: "#0f0b26" },
       { url: "https://i.imgur.com/Mw833F2.jpg", color: "#b0d4ff" },
       { url: "https://i.imgur.com/ySRieoi.jpg", color: "#ffc0cb" },
       { url: "https://i.imgur.com/f3lXmrU.jpg", color: "#b2fab4" },
@@ -195,11 +215,12 @@
       { url: "https://i.imgur.com/iPV2qng.jpg", color: "#ffcc99" }
     ];
 
-    let availableImages = [...images];
+    // Для "режима спокойствия" — только внешние картинки (без первой SVG).
+    let availableImages = images.slice(1);
 
     function changeBackground() {
       if (availableImages.length === 0) {
-        availableImages = [...images];
+        availableImages = images.slice(1);
       }
 
       const index = Math.floor(Math.random() * availableImages.length);
@@ -210,7 +231,14 @@
       document.getElementById('backgroundOverlay').style.backgroundColor = selected.color;
     }
 
-    window.onload = changeBackground;
+    function showMegumin() {
+      const selected = images[0];
+      document.getElementById('mainImage').src = selected.url;
+      document.body.style.backgroundColor = selected.color;
+      document.getElementById('backgroundOverlay').style.backgroundColor = selected.color;
+    }
+
+    window.onload = showMegumin;
 
     function toggleMenu() {
       const menu = document.getElementById("menu");
